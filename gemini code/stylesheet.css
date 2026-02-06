@@ -1,0 +1,47 @@
+
+li {
+    font-size: 1.8rem;
+    font-weight: 50;
+    color: var(--text-color);
+    margin-left: 4rem;
+    transition: all 0.5s ease;
+    border-bottom: 3px solid transparent;
+    column-rule-style: dashed;
+    display: inline;
+    list-style: none;
+    padding: 0px 10px;
+
+}
+
+#checkin-card {
+    background: #2d2d2d;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 350px;
+}
+input {
+    width: 35%;
+    padding: 15px;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    border: none;
+    margin-top: 20px;
+}
+
+button {
+    background-color: #e6821e; /* High-energy green */
+    color: #1a1a1a;
+    border: none;
+    padding: 15px 30px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 5px;
+    width: 15%;
+    margin-top: 5px;
+}
+
+button:hover {
+    background-color: #00cc6e;
+}
